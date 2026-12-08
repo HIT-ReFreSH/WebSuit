@@ -1,4 +1,8 @@
-﻿# HitRefresh.WebSuit
+﻿<p align="center">
+    <img src="images/ReFreSH-logo-integrated.svg" width="30%" alt="ReFreSH club logo" />
+</p>
+
+# HitRefresh.WebSuit
 
 This project aims to enable MobileSuit as a Service over Web.
 
